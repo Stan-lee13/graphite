@@ -25,7 +25,7 @@
 #                             builder stage is then not built at all.
 ARG GRAPHITE_BINARY=source
 
-FROM rust:1.99.1-bookworm@sha256:48b7f435b8fc6378ce43b44f15e3a47fd8919b2825f835c39bd4bd3da50af5b8 AS builder
+FROM rust:1.100.1-bookworm@sha256:49b7b30d7c9511319995d1d5f6ad7a1859588064d6d8cb67dac487c548d71d86 AS builder
 WORKDIR /usr/src/graphite
 # Cargo places target/ under the workspace root (graphite-core/) unless told
 # otherwise; pin it so the COPY below can find the binary.
