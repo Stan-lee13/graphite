@@ -12,12 +12,12 @@
     "test": "tsx --test *.test.ts"
   },
   "dependencies": {
-    "ai": "^7.0.148",
+    "ai": "^7.1.17",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
